@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tango Puzzle</title>
+
+  <!-- Tailwind Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- AOS (Animate on scroll) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"/>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+  <!-- Google Material Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg: #EDE7DF;
+      --card: #FFF;
+      --accent: #464038;
+      --muted: #9b8f86;
+      --sun: #f6c85f;
+      --moon: #90a8d0;
+    }
+
+
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <div class="topbar">
+      <div class="title">
+        <span class="material-icons" style="color:var(--accent)">public</span>
+        Tango Puzzle
+        <span class="text-sm ml-2" style="color:var(--muted); font-weight:500">— fill rows, avoid 3-in-a-row</span>
+      </div>
+
+      <div class="hud">
+        <div id="timer" class="chip">⏱ 00:00</div>
+        <button id="hintBtn" class="chip">💡 Hint</button>
+        <button id="resetBtn" class="chip">🔁 Reset</button>
+      </div>
+    </div>
+
+    <div class="mt-4" id="boardWrap" data-aos="fade-up"></div>
+  </div>
+
+  <div id="toasts"></div>
+
+  <!-- Link to external JS -->
+  <script src="./index.js"></script>
+</body>
+</html>
